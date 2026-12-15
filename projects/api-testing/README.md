@@ -21,5 +21,3 @@ pm.test("Resposta é um objeto JSON", function () {
   pm.expect(pm.response.json()).to.be.an("object");
 });
 ```
-
-Não inclua tokens, senhas, dados pessoais ou endpoints privados nas coleções públicas.
