@@ -1,0 +1,14 @@
+{
+  "name": "webdojo-cypress-e2e",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Testes E2E de login da aplicação WebDojo com Cypress",
+  "scripts": {
+    "cy:open": "cypress open",
+    "cy:run": "cypress run",
+    "cy:run:login": "cypress run --spec cypress/e2e/login.cy.js"
+  },
+  "devDependencies": {
+    "cypress": "14.1.0"
+  }
+}
