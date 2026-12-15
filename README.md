@@ -1,6 +1,6 @@
-# Leandro | QA Engineer Portfolio
+# Leandro | Analista de Qualidade - QA
 
-Portfólio profissional de Quality Assurance, com identidade visual dark e conteúdo em português.
+Portfólio profissional de Quality Assurance.
 
 ## Sobre
 Site estático responsivo para apresentar experiência, competências, certificações e projetos de QA.
@@ -8,8 +8,9 @@ Site estático responsivo para apresentar experiência, competências, certifica
 ## Tecnologias
 - HTML5
 - CSS3
-- JavaScript (vanilla)
-- GitHub Pages para publicação
+- JavaScript
+- TypeScript
+- GitHub
 
 ## Executar localmente
 Basta abrir `index.html` no navegador. Para uma experiência mais próxima de hospedagem, execute um servidor estático, por exemplo:
